@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+header {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax-container img {
+  position: absolute;
+  bottom: 0;
+}
+
+#para-one {
+  z-index: 10;
+}
+
+#para-two {
+  z-index: 9;
+  right: 0;
+}
+
+#para-three {
+  z-index: 8;
+}
+
+#para-four {
+  z-index: 7;
+}
+
+#para-five {
+  z-index: 6;
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  left: 40%;
+}
+
+#para-six {
+  z-index: 5;
+}
+
+main {
+  padding: 60px 100px;
+  background: rgb(53, 53, 41);
+}
+
+.nav-container {
+  background: rgb(53, 53, 41);
+  z-index: 20;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-container p {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+main h1 {
+  color: white;
+  margin-bottom: 40px;
+}
+
+main p {
+  color: white;
+  margin-bottom: 40px;
+  max-width: 40ch;
+  width: 100%;
+}

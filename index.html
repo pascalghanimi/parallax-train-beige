@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <p>LOGO</p>
+        <nav>
+          <a href="">HOME</a>
+          <a href="">ABOUT</a>
+          <a href="">CONTACT</a>
+          <a href="">MISSION</a>
+        </nav>
+      </div>
+      <div class="parallax-container">
+        <img src="images/1.png" alt="" id="para-one" />
+        <img src="images/2.png" alt="" id="para-two" />
+        <img src="images/3.png" alt="" id="para-three" />
+        <img src="images/4.png" alt="" id="para-four" />
+        <img src="images/5.png" alt="" id="para-five" />
+        <img src="images/6.png" alt="" id="para-six" />
+      </div>
+    </header>
+    <main>
+      <h1>BEST PARALLAX EFFECT EVER</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        consequatur error quo fugiat, voluptatem aperiam, blanditiis laborum eum
+        possimus maiores minima pariatur est. Tenetur ipsum labore aut
+        recusandae facilis ducimus mollitia ab itaque unde ex voluptas quas iste
+        enim tempora impedit, saepe magnam cumque totam veritatis adipisci
+        dignissimos maiores eligendi? Dolorem ex quam debitis doloremque
+        expedita possimus consequatur qui in vitae optio, quaerat ipsa. Quis
+        sapiente odit eius enim voluptatum maiores porro, amet illo maxime
+        doloremque? In esse eligendi odio?
+      </p>
+    </main>
+
+    <script>
+      const one = document.getElementById("para-one");
+      const two = document.getElementById("para-two");
+      const three = document.getElementById("para-three");
+      const four = document.getElementById("para-four");
+      const five = document.getElementById("para-five");
+      const six = document.getElementById("para-six");
+
+      document.addEventListener("scroll", () => {
+        let value = window.scrollY;
+        two.style.right = value + "px";
+        four.style.bottom = -0.5 * value + "px";
+        five.style.bottom = 1 * value + "px";
+      });
+    </script>
+  </body>
+</html>
